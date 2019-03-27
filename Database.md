@@ -27,3 +27,16 @@ Table of relation log-picture. Store foreign keys. This is used, becouse we may 
 * **picture_id** primary key.
 * **picture_log_id** Foreign key to log
 * **picture_path** path to picture. So we can later displayed with lightbox etc.
+## log_user
+Table of relation log-user. We may want more users affilate with one measurement
+* **log_user_id** Primary key
+* **log_user_log_id** Foreign key to log
+* **log_user_user_id** Foreign key to user
+## project
+Table with projects.  In future we may add user-project table. 
+* **project_id** Primary key
+* **project_name** Name of the project. eg. Spin waves propagation through domain wall
+* **project_date** Date of creating the project - we can use this later in ordering of logs
+* **project_desc** Brief description of project
+## sample
+table for samples. We want to add pictures of samples. 
