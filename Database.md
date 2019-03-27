@@ -1,4 +1,5 @@
 # Convention
+Please use this conventions
 ## Table names
 Use singular form - user, log, picture
 Try to keep it short!
@@ -7,6 +8,7 @@ Use singular form
 tablename_column_name - log_sample_id
 Use id for Primary key
 # Tables
+Each table explained
 ## log
 Stores logs of measurements
 * **log_id** Primary key
@@ -20,3 +22,8 @@ Stores logs of measurements
 * **log_attribute** csv format of attribute. So we can write as many params as we want. eg. degree of lambda/2 plate, temperature...
 * **log_setup_id** Foreign key  for setup.
 * **log_sample** Foreign key for sample.
+## log_pictures
+Table of relation log-picture. Store foreign keys. This is used, becouse we may want more pictures for one log.
+* **picture_id** primary key.
+* **picture_log_id** Foreign key to log
+* **picture_path** path to picture. So we can later displayed with lightbox etc.
