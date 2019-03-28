@@ -1,13 +1,13 @@
 # Convention
 Please use this conventions
 ## Table names
-Use singular form - user, log, picture
-Try to keep it short!
-For relation tables (eg. log_user) put on the first position "bigger" table 
+* Use singular form - user, log, picture
+* Try to keep it short!
+* For relation tables (eg. log_user) put on the first position "bigger" table 
 ## Column names
-Use singular form
-tablename_column_name - log_sample_id
-Use id for Primary key
+* Use singular form
+* tablename_column_name - log_sample_id
+* Use id for Primary key
 # Tables
 Each table explained
 ## log
