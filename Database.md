@@ -40,4 +40,22 @@ Table with projects.  In future we may add user-project table.
 * **project_date** Date of creating the project - we can use this later in ordering of logs
 * **project_desc** Brief description of project
 ## sample
-table for samples. We want to add pictures of samples. 
+Table for samples. We want to add pictures of samples. 
+* **sample_id** Primary key
+* **sample_name** Name of the sampke. eg. C15, Erik, PicaVymrdana
+* **sample_desc** Description of sample. Maybe here will be constants ] (I prefer csv style but let's see)
+* **sample_date** Date of fabrication of sample
+## setup
+Table for setups. eg. BLS, Lyra, Transport measurement
+* **setup_id** Primary key
+* **setup_name** Name of the setup eg. BLS1, BLS2, Lyra
+* **setup_date** Date of adding a setup to db
+## structure
+Table of structures. Each structure belongs only to one sample
+* **structure_id** Primary key
+* **structure_name** Name of the structure
+* **structure_desc** Description of structure (maybe other constants, specification)
+* **structure_date** Date of fabrication of structure
+* **structure_sample_id** id of sample to which structure belongs
+
+
